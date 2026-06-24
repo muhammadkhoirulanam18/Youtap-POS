@@ -1,0 +1,80 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map(post => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+
+const formattedDate = post.data.pubDate.toLocaleDateString('id-ID', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+
+const defaultImage = "https://d3e54v103j8qbb.cloudfront.net/plugins/Basic/assets/placeholder.60f9b1840c.svg";
+const imageSrc = post.data.heroImage || defaultImage;
+---
+
+<MainLayout title={`${post.data.title} | Youtap POS`} description={post.data.description}>
+  <div class="w-layout-blockcontainer container-37 w-container" style="padding-top: 40px; padding-bottom: 80px;">
+    <div class="div-block-1349">
+      <div class="content-section-2">
+        <div class="container-35">
+          <div class="flex-grid-wrapped gutter-20">
+            <div class="flex-item-20-2" style="width: 60%">
+              <div class="hero-blog-details-2">
+                <div class="w-layout-hflex flex-block-25">
+                  <a href="/" class="link-26">Home</a>
+                  <div class="slug-divider"></div>
+                  <a href="/blog" class="link-26">Blog</a>
+                  <div class="slug-divider"></div>
+                  <div ms-code-truncate="15" class="text-block-185 slice mobile">{post.data.title}</div>
+                </div>
+                <div class="div-block-1362">
+                  <h1 class="title-details-hero-blog-2">{post.data.title}</h1>
+                  <div class="div-block-1359">
+                    <div>
+                      <div class="date-details-blog-2">Oleh</div>
+                    </div>
+                    <div class="w-layout-hflex flex-block-8">
+                      <div class="date-details-blog-2">{post.data.author || 'Tim Youtap'}</div>
+                    </div>
+                    <div>
+                      <div class="date-details-blog-2">{formattedDate}</div>
+                    </div>
+                  </div>
+                </div>
+                <img loading="lazy" src={imageSrc} alt={post.data.title} class="image-130" style="margin-top: 20px; width: 100%; border-radius: 12px;"/>
+              </div>
+
+              <div class="fs-toc_rich-text-2" style="margin-top: 40px; line-height: 1.8;">
+                <article class="prose prose-lg max-w-none prose-img:rounded-xl prose-headings:font-bold prose-a:text-blue-600">
+                  <Content />
+                </article>
+              </div>
+            </div>
+            
+            <div class="flex-item-20-2 _40-percent" style="width: 35%">
+              <div class="sidebar-wrapper-2" style="position: sticky; top: 100px;">
+                <a href="/harga" target="_blank" class="sidebar-image-2 w-inline-block">
+                  <img sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 940px" srcset="/images/CTA-Banner-Langganan-Youtap-Starter-p-500.webp 500w, /images/CTA-Banner-Langganan-Youtap-Starter-p-800.webp 800w, /images/CTA-Banner-Langganan-Youtap-Starter.webp 1080w" alt="Banner Langganan Youtap POS Starter" src="/images/CTA-Banner-Langganan-Youtap-Starter.webp" loading="lazy" class="image-131">
+                </a>
+                <a href="https://bit.ly/POS_SideBannerBlog" target="_blank" class="sidebar-image-2 mobile-hide w-inline-block">
+                  <img sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 940px" srcset="/images/CTA-Banner-Download-Youtap-POS-p-500.webp 500w, /images/CTA-Banner-Download-Youtap-POS-p-800.webp 800w, /images/CTA-Banner-Download-Youtap-POS.webp 1080w" alt="CTA Banner Download Youtap POS" src="/images/CTA-Banner-Download-Youtap-POS.webp" loading="lazy" class="image-131">
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</MainLayout>

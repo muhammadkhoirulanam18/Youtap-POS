@@ -1,0 +1,1397 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import Hero from "../components/home/Hero.astro";
+---
+
+<style>
+  /* ===== #All-Youtap Horizontal Scroll Section ===== */
+  .all-youtap {
+    overflow: hidden;
+    background: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 50%, #f5f0ff 100%);
+  }
+
+  .sticky-wrapper {
+    position: relative;
+    overflow: hidden;
+    padding: 60px 0 80px;
+  }
+
+  .sticky-wrapper h2 {
+    text-align: center;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+    padding: 0 20px;
+  }
+
+  .sticky-wrapper .section-subtitle {
+    text-align: center;
+    color: #5a6a8a;
+    font-size: 1rem;
+    margin-bottom: 48px;
+    padding: 0 20px;
+  }
+
+  /* Desktop: horizontal overflow container */
+  .horizontal-track {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .device-list {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 32px;
+    padding: 20px 80px 40px;
+    will-change: transform;
+    align-items: flex-end;
+  }
+
+  .device-list img {
+    flex: 0 0 auto;
+    height: 500px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 20px;
+    box-shadow: 0 24px 64px rgba(0, 0, 100, 0.12), 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: block;
+    transition: transform 0.3s ease;
+  }
+
+  /* Tablet image is landscape — make it shorter but wider */
+  .device-list img[data-wide="true"] {
+    height: 340px;
+    border-radius: 12px;
+  }
+
+  /* Mobile: vertical scroll fallback */
+  @media (max-width: 768px) {
+    .sticky-wrapper {
+      padding: 40px 0 60px;
+    }
+
+    .sticky-wrapper h2 {
+      font-size: 1.5rem;
+    }
+
+    .device-list {
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+      padding: 20px;
+    }
+
+    .device-list img {
+      height: auto;
+      width: 90%;
+      max-width: 340px;
+    }
+
+    .device-list img[data-wide="true"] {
+      height: auto;
+      max-width: 90%;
+    }
+  }
+</style>
+
+<MainLayout
+  title="Index | Youtap POS"
+  description="Aplikasi kasir pintar terbaik berbasis online dengan fitur terlengkap untuk semua jenis usaha."
+>
+  <Hero />
+  <section class="section-27">
+    <div class="w-layout-blockcontainer container-14 w-container">
+      <div class="div-block-1213">
+        <h2 class="heading-93">Pilih Tipe Bisnis Anda</h2>
+      </div>
+      <div
+        data-current="Tab 1"
+        data-easing="ease"
+        data-duration-in="500"
+        data-duration-out="500"
+        class="tabs-3 w-tabs"
+      >
+        <div class="tabs-menu-wrapper w-tab-menu">
+          <a
+            data-w-tab="Tab 1"
+            class="tabs-nav-item _01 w-inline-block w-tab-link w--current"
+          >
+            <div class="tabs-nav-text">Retail</div>
+            <div class="tabs-nav-background"></div>
+          </a>
+          <a
+            data-w-tab="Tab 2"
+            class="tabs-nav-item _02 w-inline-block w-tab-link"
+          >
+            <div class="tabs-nav-text">FnB</div>
+          </a>
+          <a
+            data-w-tab="Tab 3"
+            class="tabs-nav-item _03 w-inline-block w-tab-link"
+          >
+            <div class="tabs-nav-text">Service</div>
+          </a>
+        </div>
+        <div class="tabs-content-wrapper w-tab-content">
+          <div
+            data-w-tab="Tab 1"
+            class="tab-content-item w-tab-pane w--tab-active"
+          >
+            <div class="tab-content-inner">
+              <div class="div-block-1208">
+                <img
+                  width="Auto"
+                  height="Auto"
+                  alt=""
+                  src="/images/Retail_new.jpg"
+                  loading="lazy"
+                  srcset="images/Retail_new-p-500.jpg 500w, images/Retail_new-p-800.jpg 800w, images/Retail_new.jpg 1116w"
+                  sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 940px"
+                  class="image-112"
+                />
+                <div class="div-block-1212">
+                  <div class="div-block-1209">
+                    <h4 class="heading-92">Retail</h4>
+                    <p class="paragraph-1231">
+                      Tingkatkan penjualan usaha retail dan manajemen toko Kamu
+                      dengan fitur terlengkap dari Youtap POS
+                    </p>
+                    <a
+                      data-w-id="0adc9af3-8425-dcdd-9431-5668d01644d0"
+                      href="/kategori-bisnis/retail.html"
+                      class="link-block-48 w-inline-block"
+                    >
+                      <div data-w-id="6192072d-932f-5561-bfc1-ac0d4de2c2b7">
+                        Read more
+                      </div><img
+                        loading="lazy"
+                        src="/images/Right-arrow-blue.png"
+                        alt=""
+                        class="image-113"
+                      />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-w-tab="Tab 2" class="tab-content-item w-tab-pane">
+            <div class="tab-content-inner">
+              <div class="div-block-1208">
+                <img
+                  sizes="100vw"
+                  srcset="images/FnB_new-p-500.jpg 500w, images/FnB_new-p-800.jpg 800w, images/FnB_new.jpg 1116w"
+                  alt=""
+                  src="/images/FnB_new.jpg"
+                  loading="lazy"
+                  class="image-112"
+                />
+                <div class="div-block-1212">
+                  <div class="div-block-1209">
+                    <h4 class="heading-92">FnB</h4>
+                    <p class="paragraph-1231">
+                      Aktifkan sistem kasir online POS untuk bisnis FnB seperti
+                      restoran, kafe, kedai kopi, hingga warung makan kamu untuk
+                      beralih ke transaksi digital.
+                    </p>
+                    <a
+                      href="/kategori-bisnis/fnb.html"
+                      class="link-block-48 w-inline-block"
+                    >
+                      <div>Read more</div><img
+                        loading="lazy"
+                        src="/images/Right-arrow-blue.png"
+                        alt=""
+                        class="image-113"
+                      />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-w-tab="Tab 3" class="tab-content-item w-tab-pane">
+            <div class="tab-content-inner">
+              <div class="div-block-1208">
+                <img
+                  width="176.5"
+                  sizes="100vw"
+                  alt=""
+                  src="/images/Service_new.jpg"
+                  loading="lazy"
+                  srcset="images/Service_new-p-500.jpg 500w, images/Service_new-p-800.jpg 800w, images/Service_new.jpg 1116w"
+                  class="image-112"
+                />
+                <div class="div-block-1212">
+                  <div class="div-block-1209">
+                    <h4 class="heading-92">Services</h4>
+                    <p class="paragraph-1231">
+                      Youtap POS dirancang untuk membantu dalam pengelolaan
+                      usaha berbasis service
+                    </p>
+                    <a
+                      href="/kategori-bisnis/services.html"
+                      class="link-block-48 w-inline-block"
+                    >
+                      <div>Read more</div><img
+                        loading="lazy"
+                        src="/images/Right-arrow-blue.png"
+                        alt=""
+                        class="image-113"
+                      />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section---features">
+    <section class="team-circles">
+      <div class="container-4">
+        <h2 class="centered-heading-4">
+          Terima Semua Pembayaran Untuk Semua Jenis Usaha
+        </h2>
+        <p class="centered-subheading-4 main-feature">
+          Fitur Lengkap Untuk Kembangkan Usaha
+        </p>
+        <div class="team-grid">
+          <div
+            id="w-node-e8239f8a-373e-e1ed-2f96-8ff374634c62-e81cd7ed"
+            class="team-card"
+          >
+            <img
+              src="/images/User-Management.png"
+              loading="lazy"
+              sizes="(max-width: 859px) 100vw, 859px"
+              srcset="images/User-Management-p-500.png 500w, images/User-Management.png 859w"
+              alt="Fitur User Management"
+              class="team-member-image"
+            />
+            <div class="description-feature">
+              <div class="team-member-name">Pengaturan Karyawan</div>
+              <div class="team-member-position">
+                Kelola akses karyawan ke Youtap POS, atur akses dan keamanan,
+                serta terima laporan tentang kinerja karyawan.
+              </div>
+              <a
+                href="/fitur/manajemen-pengguna.html"
+                target="_blank"
+                class="link-block-40 w-inline-block"
+              >
+                <p class="paragraph-6">More Info &gt;</p>
+              </a>
+            </div>
+          </div>
+          <div
+            id="w-node-e8239f8a-373e-e1ed-2f96-8ff374634c6c-e81cd7ed"
+            class="team-card"
+          >
+            <img
+              src="/images/RAW-Material_1.png"
+              loading="lazy"
+              sizes="(max-width: 733px) 100vw, 733px"
+              srcset="images/RAW-Material_1-p-500.png 500w, images/RAW-Material_1.png 733w"
+              alt="Fitur Raw Material"
+              class="team-member-image"
+            />
+            <div class="description-feature">
+              <div class="team-member-name">Belanja Stok (Supply Chain)</div>
+              <div class="team-member-position">
+                Melalui Youtap POS, kelola stok bahan-bahan kebutuhan usaha jadi
+                makin mudah. Anda  tidak perlu takut lagi kehabisan stok, karena
+                sudah terintegrasi dengan Belanja Stok Youtap yang dapat dipesan
+                otomatis serta pengiriman gratis.
+              </div>
+              <a
+                href="/fitur/stok-bahan-baku.html"
+                target="_blank"
+                class="link-block-33 w-inline-block"
+              >
+                <p class="paragraph-6">More Info &gt;</p>
+              </a>
+            </div>
+          </div>
+          <div
+            id="w-node-e8239f8a-373e-e1ed-2f96-8ff374634c76-e81cd7ed"
+            class="team-card"
+          >
+            <img
+              src="/images/Retail-Inventory-Stock.png"
+              loading="lazy"
+              sizes="(max-width: 966px) 100vw, 966px"
+              srcset="images/Retail-Inventory-Stock-p-500.png 500w, images/Retail-Inventory-Stock.png 966w"
+              alt="Fitur Retail Inventory Stock"
+              class="team-member-image"
+            />
+            <div class="description-feature">
+              <div class="team-member-name">Produk Inventori</div>
+              <div class="team-member-position">
+                Youtap POS berikan Anda kemudahan untuk mengelola inventaris dan
+                produk. Mulai dari menambahkan produk, add-on produk dan varian,
+                atur jumlah stok hingga penyesuaian harga. Semuanya dapat di
+                pantau dengan mudah dan efektif.
+              </div>
+              <a
+                href="/fitur/manajemen-stok.html"
+                target="_blank"
+                class="link-block-34 w-inline-block"
+              >
+                <p class="paragraph-6">More Info &gt;</p>
+              </a>
+            </div>
+          </div>
+          <div
+            id="w-node-e8239f8a-373e-e1ed-2f96-8ff374634c80-e81cd7ed"
+            class="team-card"
+          >
+            <img
+              src="/images/Order-Management-2.png"
+              loading="lazy"
+              sizes="(max-width: 917px) 100vw, 917px"
+              srcset="images/Order-Management-2-p-500.png 500w, images/Order-Management-2.png 917w"
+              alt="Fitur Order Management Versi 2"
+              class="team-member-image"
+            />
+            <div class="description-feature">
+              <div class="team-member-name">
+                Pengaturan Pesanan dan Pembayaran
+              </div>
+              <div class="team-member-position">
+                Youtap POS membantu bisnis Kamu dalam Kelola penjualan, baik di
+                toko maupun secara online, menerima pembayaran tunai dan
+                non-tunai, lengkap dengan struk dan faktur.
+              </div>
+              <a
+                href="/fitur/kasir-digital.html"
+                target="_blank"
+                class="link-block-41 w-inline-block"
+              >
+                <p class="paragraph-6">More Info &gt;</p>
+              </a>
+            </div>
+          </div>
+          <div
+            id="w-node-e8239f8a-373e-e1ed-2f96-8ff374634c8a-e81cd7ed"
+            class="team-card"
+          >
+            <img
+              src="/images/Open-Bill_1.png"
+              loading="lazy"
+              sizes="(max-width: 948px) 100vw, 948px"
+              srcset="images/Open-Bill_1-p-500.png 500w, images/Open-Bill_1.png 948w"
+              alt="Fitur Open Bill"
+              class="team-member-image"
+            />
+            <div class="description-feature">
+              <div class="team-member-name">Pengaturan Tagihan</div>
+              <div class="team-member-position">
+                Youtap POS membantu restoran dan usaha lainnya dalam mengelola
+                semua transaksi dari mulai Buat dan Pisah Tagihan serta berikan
+                rincian tagihan secara detail hingga jumlah total yang harus
+                dibayarkan.
+              </div>
+              <a
+                href="/fitur/buat-dan-pisah-tagihan.html"
+                target="_blank"
+                class="link-block-42 w-inline-block"
+              >
+                <p class="paragraph-6">More Info &gt;</p>
+              </a>
+            </div>
+          </div>
+          <div
+            id="w-node-e8239f8a-373e-e1ed-2f96-8ff374634c94-e81cd7ed"
+            class="team-card"
+          >
+            <img
+              src="/images/Retail-Product-Management.png"
+              loading="lazy"
+              alt="Fitur Retail Prodyuct Management"
+              class="team-member-image"
+            />
+            <div class="description-feature">
+              <div class="team-member-name">Pengaturan Produk</div>
+              <div class="team-member-position">
+                Youtap POS permudah Kelola produk dari membuat menambahkan,
+                edit, dan atur produk diaplikasi POS Kami, termasuk mengatur
+                harga, atur stok, dan kategori produk.
+              </div>
+              <a
+                href="/fitur/manajemen-produk.html"
+                target="_blank"
+                class="link-block-43 w-inline-block"
+              >
+                <p class="paragraph-6">More Info &gt;</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="team-circles"></section>
+  </section>
+
+  <section id="All-Youtap" class="all-youtap">
+    <div class="sticky-wrapper h-screen flex flex-col justify-center">
+      <h2>Fitur Kasir Digital Lengkap untuk Usaha Makin Mantap</h2>
+      <p class="section-subtitle">Scroll untuk jelajahi fitur unggulan Youtap POS yang siap mendukung bisnis Anda</p>
+
+      <div class="horizontal-track">
+        <div class="device-list">
+          <img src="/images/POS-Home.png" alt="Kasir Digital POS" class="phone main-phone" />
+          <img src="/images/Variant.png" alt="Varian Produk" class="phone" />
+          <img src="/images/Daily-Report.png" alt="Laporan Harian" class="phone" />
+          <img src="/images/Manage-Receipt.png" alt="Kelola Struk" class="phone" />
+          <img src="/images/Price-Adjustment.png" alt="Penyesuaian Harga" class="phone" />
+          <img src="/images/Management-Product.png" alt="Manajemen Produk" class="phone" />
+          <img src="/images/POS-Tablet.png" alt="Layar Tablet" data-wide="true" class="tablet" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+<div class="section---logo">
+  <div class="w-layout-blockcontainer main-container-4 w-container">
+    <div class="brand-logo-wrapper">
+      <div class="client-logo-slider-wrapper-2">
+        <div class="client-logo-slider-4">
+          <div class="items-5">
+            <img
+              sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 760px, 760px"
+              srcset="images/Arfa-Suppliers-p-500.png 500w, images/Arfa-Suppliers.png 760w"
+              alt="Brnad Logo"
+              src="/images/Arfa-Suppliers.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 760px, 760px"
+              srcset="images/Warteg-New-Bahari-p-500.png 500w, images/Warteg-New-Bahari.png 760w"
+              alt="Brnad Logo"
+              src="/images/Warteg-New-Bahari.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 634px) 100vw, 634px"
+              srcset="images/musi-p-500.png 500w, images/musi.png 634w"
+              alt="Brnad Logo"
+              src="/images/musi.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 561px) 100vw, 561px"
+              srcset="images/Cakraffee-p-500.png 500w, images/Cakraffee.png 561w"
+              alt="Brnad Logo"
+              src="/images/Cakraffee.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 561px) 100vw, 561px"
+              srcset="images/Hot-dog-lab-p-500.png 500w, images/Hot-dog-lab.png 561w"
+              alt="Brnad Logo"
+              src="/images/Hot-dog-lab.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 760px, 760px"
+              srcset="images/J-glow-p-500.png 500w, images/J-glow.png 760w"
+              alt="Brnad Logo"
+              src="/images/J-glow.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 634px) 100vw, 634px"
+              srcset="images/glassin-coffee-p-500.png 500w, images/glassin-coffee.png 634w"
+              alt="Brnad Logo"
+              src="/images/glassin-coffee.png"
+              loading="eager"
+              class="item-4 _40px"
+            />
+          </div>
+          <div class="items-5">
+            <img
+              sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 760px, 760px"
+              srcset="images/Arfa-Suppliers-p-500.png 500w, images/Arfa-Suppliers.png 760w"
+              alt="Brnad Logo"
+              src="/images/Arfa-Suppliers.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 760px, 760px"
+              srcset="images/Warteg-New-Bahari-p-500.png 500w, images/Warteg-New-Bahari.png 760w"
+              alt="Brnad Logo"
+              src="/images/Warteg-New-Bahari.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 634px) 100vw, 634px"
+              srcset="images/musi-p-500.png 500w, images/musi.png 634w"
+              alt="Brnad Logo"
+              src="/images/musi.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 561px) 100vw, 561px"
+              srcset="images/Cakraffee-p-500.png 500w, images/Cakraffee.png 561w"
+              alt="Brnad Logo"
+              src="/images/Cakraffee.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 561px) 100vw, 561px"
+              srcset="images/Hot-dog-lab-p-500.png 500w, images/Hot-dog-lab.png 561w"
+              alt="Brnad Logo"
+              src="/images/Hot-dog-lab.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 767px) 100vw, (max-width: 991px) 95vw, 760px, 760px"
+              srcset="images/J-glow-p-500.png 500w, images/J-glow.png 760w"
+              alt="Brnad Logo"
+              src="/images/J-glow.png"
+              loading="eager"
+              class="item-4 _40px"
+            /><img
+              sizes="(max-width: 634px) 100vw, 634px"
+              srcset="images/glassin-coffee-p-500.png 500w, images/glassin-coffee.png 634w"
+              alt="Brnad Logo"
+              src="/images/glassin-coffee.png"
+              loading="eager"
+              class="item-4 _40px"
+            />
+          </div>
+        </div>
+        <div class="css-code w-embed">
+          <style>
+            .client-logo-slider-4 {
+              animation: moveSlideshow 60s linear infinite;
+            }
+            @keyframes moveSlideshow {
+              100% {
+                transform: translateX(-50.8%);
+              }
+            }
+          </style>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<section class="section---omni-channel">
+  <div class="w-layout-blockcontainer container-21 w-container">
+    <div class="div-block-218">
+      <div class="div-block-217">
+        <div>
+          <h2 class="heading-52">
+            Platform <em>Omni-Channel </em>untuk kembangkan bisnis
+          </h2>
+        </div>
+        <div class="div-block-219">
+          <div>
+            <ul role="list" class="list-2">
+              <li class="list-omnichanel-item">
+                Multi-Currency &amp; English Support
+              </li>
+              <li class="list-omnichanel-item">
+                Sistem Pembayaran Terintegrasi
+              </li>
+              <li class="list-omnichanel-item">Manajemen Inventori</li>
+              <li class="list-omnichanel-item">Supply Chain</li>
+              <li class="list-omnichanel-item">Multi Outlet</li>
+              <li class="list-omnichanel-item">Analisis Realtime</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img
+          src="/images/Enterprise-FINAL.png"
+          loading="lazy"
+          sizes="100vw"
+          srcset="images/Enterprise-FINAL-p-500.png 500w, images/Enterprise-FINAL-p-800.png 800w, images/Enterprise-FINAL.png 1080w"
+          alt=""
+        />
+      </div>
+    </div>
+  </div>
+</section>
+<section
+  data-w-id="ec4937df-405f-e21d-db63-7552df203fbe"
+  style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0"
+  class="section---globe"
+>
+  <div class="w-layout-blockcontainer container-14 w-container">
+    <div class="div-block-119">
+      <div class="div-block-214">
+        <img
+          src="/images/globe-youtap.png"
+          loading="lazy"
+          width="484"
+          sizes="(max-width: 767px) 100vw, 484px"
+          alt=""
+          srcset="images/globe-youtap-p-500.png 500w, images/globe-youtap.png 630w"
+          class="image-74"
+        />
+      </div>
+      <div class="div-block-120">
+        <h2 class="heading-22">
+          Ribuan bisnis di Indonesia berkembang pesat bersama Youtap.
+          Bergabunglah dengan mereka!
+        </h2>
+        <div class="w-layout-grid grid-5">
+          <div class="div-block-121">
+            <h3 class="heading-45 globe-content">500Rb</h3>
+            <div class="text-block-125">Merchants</div>
+          </div>
+          <div class="div-block-121">
+            <h3 class="heading-47 globe-content"><strong>150+</strong>​</h3>
+            <div class="text-block-126">Kota di Indonesia</div>
+          </div>
+          <div class="div-block-121">
+            <h3 class="heading-46 globe-content"><strong>51+Jt</strong>​</h3>
+            <div class="text-block-124">Transaksi</div>
+          </div>
+          <div class="div-block-121">
+            <h3 class="heading-48 globe-content"><strong>70+</strong>​</h3>
+            <div class="text-block-127">Provider Pembayaran</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="section-testimony">
+  <div class="brix---container-default-11 w-container">
+    <div class="headline-text left">
+      <div class="head-2">
+        <h2 class="title testimony-title">
+          <strong class="bold"
+            >Lihat bagaimana Youtap POS dapat mengembangkan bisnis Anda</strong
+          >
+        </h2>
+      </div>
+    </div>
+    <div
+      data-delay="4000"
+      data-animation="slide"
+      class="brix---slider-wrapper w-slider"
+      data-autoplay="false"
+      data-easing="ease"
+      data-hide-arrows="true"
+      data-disable-swipe="false"
+      data-w-id="5688ca3b-debe-b49f-b5c6-ec6f9285261d"
+      data-autoplay-limit="0"
+      data-nav-spacing="3"
+      data-duration="500"
+      data-infinite="true"
+    >
+      <div class="brix---slider-mask-width-1012px w-slider-mask">
+        <div class="brix---slide-item-mg w-slide">
+          <div class="w-layout-grid uui-testimonial10_component">
+            <a
+              href="#"
+              data-w-id="5688ca3b-debe-b49f-b5c6-ec6f92852621"
+              class="uui-testimonial10_lightbox w-inline-block w-lightbox"
+            >
+              <div class="lightbox_video-overlay-layer">
+                <img
+                  loading="lazy"
+                  src="/images/play-icon.svg"
+                  alt="Play video icon"
+                  class="uui-lightbox_play-icon"
+                />
+              </div><img
+                loading="lazy"
+                src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42ea9e1d0aa301e9664fe_HOTDOGLAB.jpg"
+                alt=""
+                class="uui-testimonial10_lightbox-image"
+              />
+              <script is:inline type="application/json" class="w-json">
+                {
+                  "items": [],
+                  "group": ""
+                }
+              </script>
+            </a>
+            <div
+              id="w-node-_5688ca3b-debe-b49f-b5c6-ec6f92852625-92852616"
+              class="uui-testimonial10_content"
+            >
+              <h3 class="h3-heading medium">
+                “Lengkap banget fitur di Youtap POS udah gitu gampang pakainya”
+              </h3>
+              <div class="uui-testimonial10_client">
+                <div class="uui-testimonial10_client-info">
+                  <div class="uui-heading-tiny">Zul</div>
+                  <div class="text-p-2">Pemilik Hotdog Lab</div>
+                </div>
+                <div class="uui-testimonial10_divider"></div>
+                <div class="uui-testimonial10_logo-wrapper">
+                  <img
+                    loading="lazy"
+                    src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42ea9e1d0aa301e9664c4_command-r.svg"
+                    alt="Testimonial logo"
+                    class="uui-testimonial10_logo"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="brix---slide-item-mg w-slide">
+          <div class="w-layout-grid uui-testimonial10_component">
+            <a
+              href="#"
+              data-w-id="5688ca3b-debe-b49f-b5c6-ec6f92852639"
+              class="uui-testimonial10_lightbox w-inline-block w-lightbox"
+            >
+              <div class="lightbox_video-overlay-layer">
+                <img
+                  loading="lazy"
+                  src="/images/play-icon.svg"
+                  alt="Play video icon"
+                  class="uui-lightbox_play-icon"
+                />
+              </div><img
+                loading="lazy"
+                src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42eaae1d0aa301e96652c_ARFA-SUPPLIER.jpg"
+                alt=""
+                class="uui-testimonial10_lightbox-image"
+              />
+              <script is:inline type="application/json" class="w-json">
+                {
+                  "items": [],
+                  "group": ""
+                }
+              </script>
+            </a>
+            <div
+              id="w-node-_5688ca3b-debe-b49f-b5c6-ec6f9285263d-92852616"
+              class="uui-testimonial10_content"
+            >
+              <h3 class="h3-heading medium">
+                “Semua fitur yang ada di Youtap POS sesuai banget sama kebutuhan
+                usaha saya”
+              </h3>
+              <div class="uui-testimonial10_client">
+                <div class="uui-testimonial10_client-info">
+                  <div class="uui-heading-tiny">Gilang</div>
+                  <div class="text-p-2">Pemilik ARFA Supplier</div>
+                </div>
+                <div class="uui-testimonial10_divider"></div>
+                <div class="uui-testimonial10_logo-wrapper">
+                  <img
+                    loading="lazy"
+                    src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42ea9e1d0aa301e9664c4_command-r.svg"
+                    alt="Testimonial logo"
+                    class="uui-testimonial10_logo"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="brix---slide-item-mg w-slide">
+          <div class="brix---card-testimonial-v14">
+            <div class="brix---testimonial-v14-left-right">
+              <h3 class="title left small">
+                Saya bisa cek semua transaksi pakai <strong>Youtap BOS</strong>.
+                Kasir saya pakai <strong>Youtap POS</strong> untuk Kelola Usaha
+              </h3>
+            </div>
+            <div class="brix---testimonial-v14-left-side">
+              <img
+                alt=""
+                src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42ea8e1d0aa301e966407_Picture2.jpg"
+                class="img-testi"
+              />
+            </div>
+          </div>
+          <div class="w-layout-grid uui-testimonial10_component">
+            <a
+              href="#"
+              data-w-id="5688ca3b-debe-b49f-b5c6-ec6f92852664"
+              class="uui-testimonial10_lightbox w-inline-block w-lightbox"
+            >
+              <div class="lightbox_video-overlay-layer">
+                <img
+                  loading="lazy"
+                  src="/images/play-icon.svg"
+                  alt="Play video icon"
+                  class="uui-lightbox_play-icon"
+                />
+              </div><img
+                loading="lazy"
+                src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42eaae1d0aa301e966551_IRNA-FLO.jpg"
+                alt=""
+                class="uui-testimonial10_lightbox-image"
+              />
+              <script is:inline type="application/json" class="w-json">
+                {
+                  "items": [],
+                  "group": ""
+                }
+              </script>
+            </a>
+            <div
+              id="w-node-_5688ca3b-debe-b49f-b5c6-ec6f92852668-92852616"
+              class="uui-testimonial10_content"
+            >
+              <div class="uui-testimonial10_rating-wrapper">
+                <div class="uui-testimonial10_rating-icon w-embed">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewbox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g clip-path="url(#clip0_28_8746)">
+                      <path
+                        d="M9.53834 1.60996C9.70914 1.19932 10.2909 1.19932 10.4617 1.60996L12.5278 6.57744C12.5998 6.75056 12.7626 6.86885 12.9495 6.88383L18.3123 7.31376C18.7556 7.3493 18.9354 7.90256 18.5976 8.19189L14.5117 11.6919C14.3693 11.8139 14.3071 12.0053 14.3506 12.1876L15.5989 17.4208C15.7021 17.8534 15.2315 18.1954 14.8519 17.9635L10.2606 15.1592C10.1006 15.0615 9.89938 15.0615 9.73937 15.1592L5.14806 17.9635C4.76851 18.1954 4.29788 17.8534 4.40108 17.4208L5.64939 12.1876C5.69289 12.0053 5.6307 11.8139 5.48831 11.6919L1.40241 8.19189C1.06464 7.90256 1.24441 7.3493 1.68773 7.31376L7.05054 6.88383C7.23744 6.86885 7.40024 6.75056 7.47225 6.57744L9.53834 1.60996Z"
+                        fill="currentColor"></path>
+                    </g>
+                  </svg>
+                </div>
+                <div class="uui-testimonial10_rating-icon w-embed">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewbox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g clip-path="url(#clip0_28_8746)">
+                      <path
+                        d="M9.53834 1.60996C9.70914 1.19932 10.2909 1.19932 10.4617 1.60996L12.5278 6.57744C12.5998 6.75056 12.7626 6.86885 12.9495 6.88383L18.3123 7.31376C18.7556 7.3493 18.9354 7.90256 18.5976 8.19189L14.5117 11.6919C14.3693 11.8139 14.3071 12.0053 14.3506 12.1876L15.5989 17.4208C15.7021 17.8534 15.2315 18.1954 14.8519 17.9635L10.2606 15.1592C10.1006 15.0615 9.89938 15.0615 9.73937 15.1592L5.14806 17.9635C4.76851 18.1954 4.29788 17.8534 4.40108 17.4208L5.64939 12.1876C5.69289 12.0053 5.6307 11.8139 5.48831 11.6919L1.40241 8.19189C1.06464 7.90256 1.24441 7.3493 1.68773 7.31376L7.05054 6.88383C7.23744 6.86885 7.40024 6.75056 7.47225 6.57744L9.53834 1.60996Z"
+                        fill="currentColor"></path>
+                    </g>
+                  </svg>
+                </div>
+                <div class="uui-testimonial10_rating-icon w-embed">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewbox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g clip-path="url(#clip0_28_8746)">
+                      <path
+                        d="M9.53834 1.60996C9.70914 1.19932 10.2909 1.19932 10.4617 1.60996L12.5278 6.57744C12.5998 6.75056 12.7626 6.86885 12.9495 6.88383L18.3123 7.31376C18.7556 7.3493 18.9354 7.90256 18.5976 8.19189L14.5117 11.6919C14.3693 11.8139 14.3071 12.0053 14.3506 12.1876L15.5989 17.4208C15.7021 17.8534 15.2315 18.1954 14.8519 17.9635L10.2606 15.1592C10.1006 15.0615 9.89938 15.0615 9.73937 15.1592L5.14806 17.9635C4.76851 18.1954 4.29788 17.8534 4.40108 17.4208L5.64939 12.1876C5.69289 12.0053 5.6307 11.8139 5.48831 11.6919L1.40241 8.19189C1.06464 7.90256 1.24441 7.3493 1.68773 7.31376L7.05054 6.88383C7.23744 6.86885 7.40024 6.75056 7.47225 6.57744L9.53834 1.60996Z"
+                        fill="currentColor"></path>
+                    </g>
+                  </svg>
+                </div>
+                <div class="uui-testimonial10_rating-icon w-embed">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewbox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g clip-path="url(#clip0_28_8746)">
+                      <path
+                        d="M9.53834 1.60996C9.70914 1.19932 10.2909 1.19932 10.4617 1.60996L12.5278 6.57744C12.5998 6.75056 12.7626 6.86885 12.9495 6.88383L18.3123 7.31376C18.7556 7.3493 18.9354 7.90256 18.5976 8.19189L14.5117 11.6919C14.3693 11.8139 14.3071 12.0053 14.3506 12.1876L15.5989 17.4208C15.7021 17.8534 15.2315 18.1954 14.8519 17.9635L10.2606 15.1592C10.1006 15.0615 9.89938 15.0615 9.73937 15.1592L5.14806 17.9635C4.76851 18.1954 4.29788 17.8534 4.40108 17.4208L5.64939 12.1876C5.69289 12.0053 5.6307 11.8139 5.48831 11.6919L1.40241 8.19189C1.06464 7.90256 1.24441 7.3493 1.68773 7.31376L7.05054 6.88383C7.23744 6.86885 7.40024 6.75056 7.47225 6.57744L9.53834 1.60996Z"
+                        fill="currentColor"></path>
+                    </g>
+                  </svg>
+                </div>
+                <div class="uui-testimonial10_rating-icon w-embed">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewbox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g clip-path="url(#clip0_28_8746)">
+                      <path
+                        d="M9.53834 1.60996C9.70914 1.19932 10.2909 1.19932 10.4617 1.60996L12.5278 6.57744C12.5998 6.75056 12.7626 6.86885 12.9495 6.88383L18.3123 7.31376C18.7556 7.3493 18.9354 7.90256 18.5976 8.19189L14.5117 11.6919C14.3693 11.8139 14.3071 12.0053 14.3506 12.1876L15.5989 17.4208C15.7021 17.8534 15.2315 18.1954 14.8519 17.9635L10.2606 15.1592C10.1006 15.0615 9.89938 15.0615 9.73937 15.1592L5.14806 17.9635C4.76851 18.1954 4.29788 17.8534 4.40108 17.4208L5.64939 12.1876C5.69289 12.0053 5.6307 11.8139 5.48831 11.6919L1.40241 8.19189C1.06464 7.90256 1.24441 7.3493 1.68773 7.31376L7.05054 6.88383C7.23744 6.86885 7.40024 6.75056 7.47225 6.57744L9.53834 1.60996Z"
+                        fill="currentColor"></path>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="h3-heading medium">
+                “Dengan aplikasi Youtap POS, saya dapat dengan mudah mengecek
+                stok dan seluruh penjualan reseller saya”
+              </h3>
+              <div class="uui-testimonial10_client">
+                <div class="uui-testimonial10_client-info">
+                  <div class="uui-heading-tiny">Irna</div>
+                  <div class="text-p-2">Pemilik Irna Flo JGlow</div>
+                </div>
+                <div class="uui-testimonial10_divider"></div>
+                <div class="uui-testimonial10_logo-wrapper">
+                  <img
+                    loading="lazy"
+                    src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42ea9e1d0aa301e9664c4_command-r.svg"
+                    alt="Testimonial logo"
+                    class="uui-testimonial10_logo"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="brix---btn-slider-arrow-left---testimonial-v12 w-slider-arrow-left"
+      >
+        <img
+          loading="lazy"
+          src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42ea7e1d0aa301e96639c_left-arrow-line-icon-elements-brix-templates.svg"
+          alt=""
+        />
+      </div>
+      <div
+        class="brix---btn-slider-arrow-right---testimonial-v12-3 w-slider-arrow-right"
+      >
+        <img
+          loading="lazy"
+          src="https://uploads-ssl.webflow.com/616d24eebbeca651471d975d/66b42ea8e1d0aa301e9663fc_right-arrow-line-icon-elements-brix-templates.svg"
+          alt=""
+        />
+      </div>
+      <div class="brix---hidden-desktop w-slider-nav w-round"></div>
+    </div>
+  </div>
+</div>
+<section class="section-faq">
+  <div class="youtap---container w-container">
+    <div class="headline-text left">
+      <div class="head">
+        <h3 class="title left">Temukan Informasi Youtap POS Di sini</h3>
+      </div>
+    </div>
+    <div class="uui-faq04_component">
+      <div class="w-layout-grid uui-faq04_layout">
+        <div class="uui-faq04_list first-col">
+          <div class="uui-faq04_accordion">
+            <div
+              data-w-id="723fcb58-ad79-f5e5-c5ee-11514e225537"
+              class="uui-faq04_question"
+            >
+              <div class="uui-faq04_heading">Apa itu Youtap POS?</div>
+              <div class="uui-faq04_icon-wrapper">
+                <div class="accordion-icon_component">
+                  <div class="accordion-icon_horizontal-line"></div>
+                  <div class="accordion-icon_vertical-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="uui-faq04_answer">
+              <div class="uui-text-size-medium">
+                Youtap POS merupakan aplikasi kasir digital yang menyediakan
+                fitur lengkap untuk mengelola berbagai jenis bisnis FnB, bisnis
+                retail, dan layanan jasa. Merchant dapat melakukan transaksi
+                digital, mengelola produk &amp; karyawan, serta mendapatkan
+                laporan lengkap secara real-time.
+              </div>
+            </div>
+          </div>
+          <div class="uui-faq04_accordion">
+            <div
+              data-w-id="723fcb58-ad79-f5e5-c5ee-11514e225542"
+              class="uui-faq04_question"
+            >
+              <div class="uui-faq04_heading">
+                Apakah Youtap POS Cocok untuk Bisnis Anda?
+              </div>
+              <div class="uui-faq04_icon-wrapper">
+                <div class="accordion-icon_component">
+                  <div class="accordion-icon_horizontal-line"></div>
+                  <div class="accordion-icon_vertical-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="uui-faq04_answer">
+              <div class="uui-text-size-medium">
+                Youtap POS tersedia untuk semua kategori bisnis, mulai dari  FnB
+                seperti restoran, kafe, hingga warung makan. Kemudian,  juga
+                cocok untuk bisnis retail seperti toko kelontong, minimarket,
+                toko elektronik, dan toko souvenir. Bahkan bisa digunakan untuk
+                bisnis penyedia jasa seperti salon, laundry, wisata, karaoke,
+                atraksi olah raga dan bengkel.
+              </div>
+            </div>
+          </div>
+          <div
+            id="w-node-_723fcb58-ad79-f5e5-c5ee-11514e22554e-4e22552c"
+            class="uui-faq04_accordion"
+          >
+            <div
+              data-w-id="723fcb58-ad79-f5e5-c5ee-11514e22554f"
+              class="uui-faq04_question"
+            >
+              <div class="uui-faq04_heading">
+                Bagaimana Cara Daftar Youtap POS?
+              </div>
+              <div class="uui-faq04_icon-wrapper">
+                <div class="accordion-icon_component">
+                  <div class="accordion-icon_horizontal-line"></div>
+                  <div class="accordion-icon_vertical-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="uui-faq04_answer">
+              <div class="uui-text-size-medium">
+                Anda bisa langsung download aplikasi Youtap POS di PlayStore dan
+                AppStore . Kemudian daftarkan diri Anda dengan klik &quot;Daftar
+                Sekarang&quot;. Setelah itu baru daftarkan bisnis Anda untuk
+                menjadi merchant di Youtap.
+              </div>
+              <div class="uui-space-medium"></div>
+            </div>
+          </div>
+          <div class="uui-faq04_accordion">
+            <div
+              data-w-id="723fcb58-ad79-f5e5-c5ee-11514e22555c"
+              class="uui-faq04_question"
+            >
+              <div class="uui-faq04_heading">
+                Perangkat yang Dibutuhkan untuk Youtap POS?
+              </div>
+              <div class="uui-faq04_icon-wrapper">
+                <div class="accordion-icon_component">
+                  <div class="accordion-icon_horizontal-line"></div>
+                  <div class="accordion-icon_vertical-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="uui-faq04_answer">
+              <div class="uui-text-size-medium">
+                Aplikasi Youtap POS tersedia dalam versi mobile dan tablet untuk
+                diunduh di PlayStore dan AppStore. Perangkat memerlukan
+                setidaknya versi 5.0 Lollipop di Android, dan iOS 12.
+              </div>
+              <div class="uui-space-medium"></div>
+            </div>
+          </div>
+          <div class="uui-faq04_accordion last-item">
+            <div
+              data-w-id="723fcb58-ad79-f5e5-c5ee-11514e225568"
+              class="uui-faq04_question"
+            >
+              <div class="uui-faq04_heading">
+                Berapa Harga dan Layanan Youtap POS?
+              </div>
+              <div class="uui-faq04_icon-wrapper">
+                <div class="accordion-icon_component">
+                  <div class="accordion-icon_horizontal-line"></div>
+                  <div class="accordion-icon_vertical-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="uui-faq04_answer">
+              <div class="uui-text-size-medium">
+                Youtap menyediakan berbagai paket berlangganan sesuai kebutuhan
+                bisnis Anda. Silakan kunjungi halaman harga untuk melihat detail
+                penjelasan serta fitur lengkapnya. Daftar sekarang dan nikmati
+                uji coba gratis untuk mencoba semua fitur yang tersedia di
+                Youtap POS
+              </div>
+              <div class="uui-space-medium"></div>
+            </div>
+          </div>
+          <div class="uui-faq04_accordion last-item">
+            <div
+              data-w-id="723fcb58-ad79-f5e5-c5ee-11514e225574"
+              class="uui-faq04_question"
+            >
+              <div class="uui-faq04_heading">
+                Jenis Pembayaran Apa yang Tersedia di Youtap POS?
+              </div>
+              <div class="uui-faq04_icon-wrapper">
+                <div class="accordion-icon_component">
+                  <div class="accordion-icon_horizontal-line"></div>
+                  <div class="accordion-icon_vertical-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="uui-faq04_answer">
+              <div class="uui-text-size-medium">
+                Youtap POS menyediakan berbagai metode pembayaran tunai dan
+                non-tunai seperti CPM, MPM, QR statis, serta metode pembayaran
+                lainnya. Dirancang untuk mendukung transaksi multi-currency bagi
+                merchant internasional.
+              </div>
+              <div class="uui-space-medium"></div>
+            </div>
+          </div>
+          <div class="uui-faq04_accordion last-item">
+            <div
+              data-w-id="631ae95f-55cb-5815-86d1-64554803959c"
+              class="uui-faq04_question"
+            >
+              <div class="uui-faq04_heading">
+                Apakah Youtap POS mendukung multi-currency?
+              </div>
+              <div class="uui-faq04_icon-wrapper">
+                <div class="accordion-icon_component">
+                  <div class="accordion-icon_horizontal-line"></div>
+                  <div class="accordion-icon_vertical-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="uui-faq04_answer">
+              <div class="uui-text-size-medium">
+                Ya. Youtap POS mendukung transaksi multi-currency.<br />Merchant
+                dapat mendaftar dan memilih mata uang yang diinginkan. Mata uang
+                yang dipilih akan diterapkan pada seluruh transaksi di dalam
+                sistem POS, sehingga memudahkan operasional bisnis di berbagai
+                negara.
+              </div>
+              <div class="uui-space-medium"></div>
+            </div>
+          </div>
+          <div class="uui-faq04_accordion last-item">
+            <div
+              data-w-id="9469b583-9726-10ec-3a3e-f0d62b79338b"
+              class="uui-faq04_question"
+            >
+              <div class="uui-faq04_heading">
+                Apakah versi Bahasa Inggris didukung sepenuhnya?
+              </div>
+              <div class="uui-faq04_icon-wrapper">
+                <div class="accordion-icon_component">
+                  <div class="accordion-icon_horizontal-line"></div>
+                  <div class="accordion-icon_vertical-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="uui-faq04_answer">
+              <div class="uui-text-size-medium">
+                Ya. Versi Bahasa Inggris Youtap POS didukung sepenuhnya.<br
+                />Seluruh fitur utama POS tersedia dalam Bahasa Inggris dan
+                Bahasa Indonesia, sehingga cocok untuk merchant internasional.
+                Anda dapat mengganti bahasa langsung melalui pengaturan
+                aplikasi.
+              </div>
+              <div class="uui-space-medium"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="w-layout-blockcontainer youtap---container-default seo w-container"
+    >
+      <div data-w-id="723fcb58-ad79-f5e5-c5ee-11514e225598" class="headline">
+        <div class="uui-faq04_heading">
+          <strong class="bold-text-21"
+            >Youtap POS: Solusi Praktis Manajemen Bisnis dengan Aplikasi Kasir
+            Digital</strong
+          >
+        </div>
+      </div>
+      <div class="text-p-2">
+        Youtap POS merupakan aplikasi kasir online yang dibuat dengan sistem
+        kasir yang dirancang untuk mengoptimalkan operasional bisnis Anda dengan
+        fitur-fitur canggih dan sudah terintegrasi. Melalui Youtap POS,
+        pencatatan transaksi menjadi lebih mudah dan akurat, baik untuk
+        pembayaran tunai (cash) maupun non-tunai (cashless). Platform aplikasi
+        kasir digital yang kami buat menyediakan solusi lengkap untuk berbagai
+        kategori bisnis yang bertujuan dalam memastikan pengalaman manajemen
+        yang efisien dan efektif.
+      </div>
+      <div
+        data-w-id="723fcb58-ad79-f5e5-c5ee-11514e2255a3"
+        class="baca-wrapper"
+      >
+        <div class="baca">
+          <div class="button-text">Baca Selengkapnya</div>
+        </div>
+      </div>
+      <div class="more-text">
+        <div>
+          <h3 class="sub-heading-seo">
+            Pencatatan Transaksi yang Akurat dan Mudah
+          </h3>
+          <div class="text-p-2">
+            Youtap POS mempermudah pencatatan transaksi dengan sistem yang
+            otomatis dan terintegrasi. Setiap transaksi tercatat dengan detail,
+            termasuk item yang dibeli, jumlah pembayaran, dan metode pembayaran.
+            Hal ini membantu mengurangi kesalahan manual dan memudahkan
+            pelacakan riwayat transaksi, sehingga Anda dapat mengelola laporan
+            keuangan dengan lebih efisien dan akurat.
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading-seo">
+            Kemudahan Pembayaran Cash &amp; Cashless
+          </h3>
+          <div class="text-p-2">
+            Fitur pembayaran cash dan cashless yang fleksibel pada Youtap POS
+            memungkinkan pelanggan untuk membayar dengan berbagai metode,
+            termasuk kartu kredit, debit, dan dompet digital. Dengan dukungan
+            berbagai metode pembayaran, Anda dapat meningkatkan kenyamanan
+            pelanggan dan mempercepat proses transaksi, yang pada gilirannya
+            meningkatkan kepuasan pelanggan dan efisiensi operasional.
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading-seo">
+            Multi Device untuk Keterhubungan yang Lebih Baik
+          </h3>
+          <div class="text-p-2">
+            Youtap POS mendukung penggunaan multi device, memungkinkan Anda
+            untuk mengakses sistem dari berbagai perangkat seperti tablet,
+            smartphone, dan komputer. Integrasi multi device ini memberikan
+            fleksibilitas dalam pengelolaan transaksi dan laporan, memudahkan
+            Anda untuk memantau bisnis dari mana saja dan kapan saja. Dengan
+            konektivitas yang seamless, tim Anda dapat berkoordinasi lebih
+            efektif dan meningkatkan produktivitas.
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading-seo">
+            Fitur Add-On untuk Penyesuaian Kebutuhan Bisnis
+          </h3>
+          <div class="text-p-2">
+            Kami memahami bahwa setiap bisnis memiliki kebutuhan yang unik.
+            Youtap POS menyediakan berbagai fitur add-on yang dapat disesuaikan
+            untuk memenuhi kebutuhan spesifik Anda. Mulai dari modul untuk
+            manajemen promosi hingga integrasi dengan sistem inventaris, fitur
+            add-on kami memungkinkan Anda untuk menyesuaikan sistem POS sesuai
+            dengan model bisnis Anda dan memaksimalkan fungsionalitasnya.
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading-seo">
+            Analisa Pintar untuk Keputusan yang Lebih Baik
+          </h3>
+          <div class="text-p-2">
+            Analisa pintar adalah salah satu keunggulan utama Youtap POS. Dengan
+            fitur analitik yang mendalam, Anda dapat mengakses data transaksi
+            dan kinerja bisnis secara real-time. Analisis ini mencakup laporan
+            penjualan, tren produk, dan perilaku pelanggan, membantu Anda
+            membuat keputusan strategis yang lebih baik dan mengidentifikasi
+            peluang untuk pertumbuhan bisnis.
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading-seo">Pengelolaan Stok yang Efisien</h3>
+          <div class="text-p-2">
+            Atur stok dengan lebih efektif menggunakan fitur manajemen
+            inventaris dari Youtap POS. Sistem kami memungkinkan Anda untuk
+            memantau stok barang secara real-time, mengatur pengadaan, dan
+            mengelola level persediaan. Fitur ini membantu mencegah kekurangan
+            atau kelebihan stok, memastikan bahwa Anda selalu memiliki produk
+            yang tepat tersedia untuk pelanggan Anda.
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading-seo">
+            Custom Receipt untuk Branding yang Kuat
+          </h3>
+          <div class="text-p-2">
+            Youtap POS juga dapat membantu Anda dalam membuat custom receipt
+            yang mencerminkan merek bisnis. Desain struk pembayaran dapat
+            disesuaikan dengan logo, warna, dan informasi perusahaan Anda,
+            meningkatkan identitas merek dan memberikan pengalaman belanja yang
+            lebih personal. Custom receipt ini tidak hanya menambah
+            profesionalisme, tetapi juga memperkuat branding bisnis Anda di mata
+            pelanggan.
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-heading-seo">
+            E-Menu dan Kasir Digital untuk Pengalaman Modern
+          </h3>
+          <div class="text-p-2">
+            Youtap POS menyertakan fitur e-menu dan kasir digital untuk
+            meningkatkan efisiensi dan pengalaman pelanggan. E-menu memungkinkan
+            pelanggan untuk melihat dan memilih produk secara digital, sementara
+            kasir digital mempercepat proses pembayaran dengan antarmuka yang
+            user-friendly. Fitur-fitur ini membantu memperbarui cara Anda
+            berinteraksi dengan pelanggan, memberikan solusi modern yang
+            memudahkan transaksi dan meningkatkan kepuasan pelanggan.
+          </div>
+        </div>
+        <div
+          data-w-id="723fcb58-ad79-f5e5-c5ee-11514e2255aa"
+          class="tutup-wrapper"
+        >
+          <div class="baca">
+            <div class="button-text">Muat lebih sedikit</div>
+          </div>
+        </div>
+        <div class="uui-space-medium"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-7">
+  <div class="w-layout-blockcontainer container-5 w-container">
+    <div class="div-block-27">
+      <img
+        src="/images/cta-pricing.jpg"
+        loading="lazy"
+        sizes="100vw"
+        srcset="images/cta-pricing-p-500.jpg 500w, images/cta-pricing-p-800.jpg 800w, images/cta-pricing.jpg 1000w"
+        alt=""
+        class="image-100"
+      />
+      <div class="div-block-29">
+        <h2 class="centered-heading-4 text-left experience">
+          Kelola Usahamu <br />Makin Mantap<br /> dengan Youtap POS
+        </h2>
+        <div class="text-block-81">
+          Solusi tepat untuk kelola semua kategori bisnis dan usaha mulai dari
+          retail, FnB atau jasa. Semua Bisa dengan Youtap POS
+        </div>
+        <div class="head-2">
+          <h3 class="title-2 price head experience-start-from">
+            Harga mulai dari
+          </h3>
+          <h3 class="title-2 price highlight experience-price">
+            Rp 2.000/Hari<sup>*​</sup>
+          </h3>
+          <div class="description-3 price">
+            *Untuk berlangganan 1 tahun Paket Youtap Starter<br />
+          </div>
+        </div>
+        <div class="div-block-28">
+          <a
+            id="link-btn-pos"
+            href="https://play.google.com/store/apps/details?id=id.youtap.merchant.tablet&hl=en"
+            target="_blank"
+            class="btn-experience-solid-bca w-button">Download</a
+          >
+          <a
+            id="link-btn-pos"
+            href="/harga"
+            target="_blank"
+            class="btn-experience-solid-bca outline w-button">Harga</a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script is:inline type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "WebSite",
+    "name": "Youtap POS",
+    "url": "https://www.pos.youtap.id/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "{search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+</script>
+
+<script>
+  import "../scripts/All-youtap.js";
+</script>
+
+</MainLayout>

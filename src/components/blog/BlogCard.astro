@@ -1,0 +1,58 @@
+---
+export interface Props {
+  title: string;
+  description: string;
+  pubDate: Date;
+  heroImage?: string;
+  slug: string;
+  isHighlight?: boolean;
+}
+
+const { title, description, pubDate, heroImage, slug, isHighlight = false } = Astro.props;
+
+const formattedDate = pubDate.toLocaleDateString('id-ID', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+
+const defaultImage = "https://d3e54v103j8qbb.cloudfront.net/plugins/Basic/assets/placeholder.60f9b1840c.svg";
+const imageSrc = heroImage || defaultImage;
+const postUrl = `/blog/${slug}`;
+---
+
+{isHighlight ? (
+  <div role="listitem" class="div-block-1294 w-dyn-item">
+    <a href={postUrl} class="div-block-1295 w-inline-block">
+      <div class="div-block-1298">
+        <img loading="lazy" src={imageSrc} alt={title} class="image-120" />
+      </div>
+      <div class="div-block-1296">
+        <div>
+          <h2 class="heading-105">{title}</h2>
+          <p class="paragraph-1237">{description}</p>
+        </div>
+        <div class="div-block-1297">
+          <div class="text-block-171">{formattedDate}</div>
+        </div>
+      </div>
+    </a>
+  </div>
+) : (
+  <div role="listitem" class="w-dyn-item">
+    <a href={postUrl} class="link-block-50 w-inline-block">
+      <img loading="lazy" src={imageSrc} alt={title} class="thumbnail-img-blog-3" />
+      <div class="div-block-1338 list-blog">
+        <div class="div-block-1337">
+          <h3 fs-cmsfilter-field="IDENTIFIER" class="title-list-blog-3">{title}</h3>
+          <div class="w-layout-hflex flex-block-24">
+            <div class="w-layout-hflex blok-info-list-blog">
+              <div class="info-visitor-blog-5">{formattedDate}</div>
+            </div>
+          </div>
+          <p class="thumbnail-description-blog-2">{description}</p>
+        </div>
+      </div>
+    </a>
+  </div>
+)}
